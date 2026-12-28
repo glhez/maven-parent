@@ -98,7 +98,7 @@
     <plg.compiler.version>3.16.0</plg.compiler.version>
     <plg.dependency.version>3.11.0</plg.dependency.version>
     <plg.deploy.version>3.2.0</plg.deploy.version>
-    <plg.enforcer.version>3.7.0</plg.enforcer.version>
+    <plg.enforcer.version>3.8.0</plg.enforcer.version>
     <plg.failsafe.version>3.7.0</plg.failsafe.version>
     <plg.flatten.version>1.10.1</plg.flatten.version>
     <plg.git-commit-id.version>10.1.1</plg.git-commit-id.version>
