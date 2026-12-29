@@ -1,4 +1,4 @@
-# Project Settings ![Build](https://github.com/glhez/project-settings/workflows/Build/badge.svg)
+# Project Settings ![Build](https://github.com/glhez/maven-parent/workflows/Build/badge.svg)
 
 This repository contains project settings for my personal project (as found in the other repositories).
 

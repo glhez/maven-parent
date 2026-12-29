@@ -10,7 +10,7 @@
 
   <description>This project contains settings (dependencies/plugins versions) for my various Java project and set some default configuration.</description>
 
-  <url>https://github.com/glhez/project-settings</url>
+  <url>https://github.com/glhez/maven-parent</url>
 
   <modules>
     <module>java-21</module>
@@ -18,8 +18,8 @@
   </modules>
 
   <scm>
-    <connection>scm:git:https://github.com/glhez/project-settings</connection>
-    <developerConnection>scm:git:git@github.com:glhez/project-settings.git</developerConnection>
+    <connection>scm:git:https://github.com/glhez/maven-parent</connection>
+    <developerConnection>scm:git:git@github.com:glhez/maven-parent.git</developerConnection>
     <tag>HEAD</tag>
   </scm>
 
