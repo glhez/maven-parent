@@ -28,10 +28,6 @@
       <id>glhez-m2-repo-releases</id>
       <url>${publish.directory.releases}</url>
     </repository>
-    <snapshotRepository>
-      <id>glhez-m2-repo-snapshots</id>
-      <url>${publish.directory.snapshots}</url>
-    </snapshotRepository>
     <site>
       <id>glhez-m2-repo-site</id>
       <url>${publish.directory.projectSite}</url>
